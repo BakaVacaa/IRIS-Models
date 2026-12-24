@@ -1,6 +1,8 @@
 ## IR:IS MUSIQ Model Pack v1
 
-Optional offline quality scoring for IR:IS 0.5.2-preview.3 and later. KonIQ estimates technical quality and AVA estimates aesthetics. Both run locally during group review.
+Optional AI models for IR:IS, a privacy-focused photo organization and duplicate detection application. All models run locally on your device.
+
+These models are for IR:IS v0.5.2-preview.3 and later. KonIQ estimates technical quality and AVA estimates aesthetics. Both run locally during group review.
 
 ### Install
 
