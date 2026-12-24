@@ -15,5 +15,3 @@ The IR:IS project converted Google's [MUSIQ KonIQ-10k v1](https://www.kaggle.com
 This independent conversion is distributed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The ZIP includes LICENSE.txt, NOTICE.txt and individual file checksums. Google does not sponsor this release.
 
 Original research by Junjie Ke, Qifei Wang, Yilin Wang, Peyman Milanfar and Feng Yang, [MUSIQ: Multi-scale Image Quality Transformer](https://arxiv.org/abs/2108.05997), ICCV 2021.
-
-**ZIP SHA-256** `01d43779fd30e996b6fc3d5d13b80208e5d6685856d636e442a21caaf600aa4a`
